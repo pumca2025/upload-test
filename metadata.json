@@ -1,0 +1,5 @@
+{
+  "name": "Ludo Game",
+  "description": "A digital implementation of the classic board game Ludo, where players race their four pieces from start to finish according to the rolls of a single die. The game supports up to four players (red, green, yellow, blue) and includes core Ludo mechanics like safe spots, capturing opponent pieces, and needing a six to start.",
+  "requestFramePermissions": []
+}
